@@ -24,7 +24,7 @@
     "@types/node": "^26.6.11",
     "@types/passport": "^1.0.17",
     "mongoose": "^9.13.1",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "prettier-plugin-organize-imports": "^4.3.0",
     "tsc-watch": "^7.2.1",
     "typescript": "^7.0.2"
